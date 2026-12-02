@@ -149,3 +149,21 @@ Titles and order of the planned books may change.
 | 23 | Python for Kids | Planned |
 | 24 | Python for Game Development | Planned |
 | 25 | Python Interview Prep | Planned |
+
+## Going further: big data
+
+Most examples in this book use pandas, which works well for data that fits
+in your computer's memory. The book already covers the next step on a single
+machine:
+
+- **Polars**: a fast DataFrame library with a pandas-like feel (Chapter 22).
+- **DuckDB**: run SQL directly on CSV and Parquet files, including files
+  larger than memory (Chapter 22 and Project 13).
+
+When data is spread across many machines, the usual tool is:
+
+- **PySpark**: the Python API for Apache Spark. It also runs in local mode
+  on a laptop for learning.
+
+PySpark is covered in depth in *Python for Data Engineering*, a future book
+in the Python for… series. See the series list above for what's available.
